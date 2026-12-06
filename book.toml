@@ -6,7 +6,7 @@ src = "src"
 [build]
 build-dir = "dist"
 
-# Theorem-style boxes: > [!DEFINITION], [!THEOREM], [!PROPOSITION], [!COROLLARY].
+# Titled boxes: > [!KIND] for any kind except mdBook's alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION), e.g. [!DEFINITION], [!COROLLARY].
 [preprocessor.callouts]
 command = "python3 callouts.py"
 

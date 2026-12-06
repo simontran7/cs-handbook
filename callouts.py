@@ -7,17 +7,18 @@ Turns a blockquote such as
     > body...
 
 into a titled box (`<div class="env env-proposition">`) styled by
-theme/custom.css. Supported kinds: DEFINITION, THEOREM, PROPOSITION,
-COROLLARY. An untitled definition is named after its first **bold** term, so
+theme/custom.css. Any kind works and every kind looks the same; the kind
+names the box, so [!COROLLARY] gives "Corollary" and [!PROOF_SKETCH] gives
+"Proof sketch". An untitled box is named after its first **bold** term, so
 "> [!DEFINITION]\n> A **cache** is ..." becomes "Definition (Cache)".
-GitHub alerts (NOTE, TIP, WARNING, ...) are left to mdBook.
+mdBook's own alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION) are left to it.
 """
 
 import json
 import re
 import sys
 
-KINDS = {"definition", "theorem", "proposition", "corollary"}
+ALERTS = {"note", "tip", "important", "warning", "caution"}
 START = re.compile(r"^>[ \t]*\[!(\w+)\][ \t]*(.*)$")
 BOLD = re.compile(r"\*\*(.+?)\*\*")
 ABBREVIATION = re.compile(r"\s*\([A-Z0-9]+\)$")
@@ -28,9 +29,9 @@ def capitalize(text):
 
 
 def box(kind, title, body):
-    heading = capitalize(kind)
+    heading = capitalize(kind.replace("_", " "))
     name = title
-    if not name and kind == "definition":
+    if not name:
         bold = BOLD.search("\n".join(body))
         if bold:
             name = capitalize(ABBREVIATION.sub("", bold.group(1)).strip())
@@ -59,7 +60,7 @@ def convert(markdown):
             marker = stripped[:3]
             fence = None if fence == marker else (fence or marker)
         match = None if fence else START.match(line)
-        if not match or match.group(1).lower() not in KINDS:
+        if not match or match.group(1).lower() in ALERTS:
             out.append(line)
             i += 1
             continue

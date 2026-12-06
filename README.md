@@ -14,7 +14,7 @@ Pushes to `main` deploy to GitHub Pages through `.github/workflows/deploy.yml`.
 
 ## Writing
 
-Theorem-style boxes are blockquotes tagged with a kind:
+Titled boxes are blockquotes tagged with a kind:
 
 ```md
 > [!DEFINITION]
@@ -24,7 +24,7 @@ Theorem-style boxes are blockquotes tagged with a kind:
 > ...
 ```
 
-Supported kinds are `DEFINITION`, `THEOREM`, `PROPOSITION` and `COROLLARY`. GitHub alerts (`[!NOTE]`, `[!TIP]`, `[!WARNING]`, ...) render through mdBook as usual.
+Any kind works and all boxes share one style. The kind becomes the title, so `[!COROLLARY]` gives "Corollary" and `[!PROOF_SKETCH]` gives "Proof sketch". A box without a title is named after its first **bold** term. mdBook's own alerts (`[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`) render as usual.
 
 Math uses `$...$` inline and `$$...$$` for display.
 
