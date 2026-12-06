@@ -1,6 +1,6 @@
 # CS Handbook
 
-A computer science handbook, built with [mdBook](https://rust-lang.github.io/mdBook/).
+computer science handbook
 
 ## Building
 
