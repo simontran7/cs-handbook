@@ -1,0 +1,20 @@
+[book]
+title = "CS Handbook"
+description = "A computer science handbook"
+src = "src"
+
+[build]
+build-dir = "dist"
+
+# Theorem-style boxes: > [!DEFINITION], [!THEOREM], [!PROPOSITION], [!COROLLARY].
+[preprocessor.callouts]
+command = "python3 callouts.py"
+
+# `$...$` and `$$...$$` math
+[preprocessor.katex]
+after = ["links", "callouts"]
+
+[output.html]
+additional-css = ["theme/custom.css"]
+# GitHub Pages serves the site under /cs-handbook/; the 404 page needs it for its links.
+site-url = "/cs-handbook/"
