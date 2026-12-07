@@ -1,32 +1,19 @@
 :root {
-  --env-definition: #8a8f5c;
-  --env-definition-bg: #f3f4ec;
-  --env-math: #b04a80;
-  --env-math-bg: #faf0f5;
+  --env-color: #8a8f5c;
+  --env-bg: #f3f4ec;
   --env-title-text: #ffffff;
 }
 
 .coal,
 .navy,
 .ayu {
-  --env-definition: #62664a;
-  --env-definition-bg: #25261f;
-  --env-math: #8a3d66;
-  --env-math-bg: #2b2027;
+  --env-color: #62664a;
+  --env-bg: #25261f;
   --env-title-text: #f3f1ee;
 }
 
 .env {
-  --env-color: var(--env-definition);
-  --env-bg: var(--env-definition-bg);
   margin: 1.5em 0;
-}
-
-.env-theorem,
-.env-proposition,
-.env-corollary {
-  --env-color: var(--env-math);
-  --env-bg: var(--env-math-bg);
 }
 
 .env-title {
