@@ -25,6 +25,8 @@
 - [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
 - [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/description/)
 - [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/description/)
+- [344. Reverse String](https://leetcode.com/problems/reverse-string/description/)
+- [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/)
 
 ## Sliding Window
 
@@ -70,10 +72,11 @@
 
 ### Digit `dp[pos][...]` (position in a number)
 
+## String Matching
+
+- [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/description/)
+  
 ## Niche
 
 - [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/description/)
 
-## String Matching
-
-- [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/description/)
