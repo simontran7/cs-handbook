@@ -9,6 +9,7 @@
 - [747. Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/description/)
 - [498. Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/description/)
 - [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/description/)
+- [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/description/)
 
 ## Maps and Sets
 
