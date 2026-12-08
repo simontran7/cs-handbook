@@ -2,19 +2,27 @@
 
 computer science handbook
 
-## Building
+## Installation
 
-Install `mdbook` and `mdbook-katex`, then run:
+### Dependencies
+
+- mdbook
+- mdbook-katex
+- TeX Live
+
+### Steps
 
 ```sh
 mdbook serve --open
 ```
 
-Pushes to `main` deploy to GitHub Pages through `.github/workflows/deploy.yml`.
-
 ## Writing
 
-Titled boxes are blockquotes tagged with a kind:
+### Callouts
+
+Just as mdBook's own alerts (`[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`), titled boxes are blockquotes tagged with a kind, which becomes the title.
+
+For example:
 
 ```md
 > [!DEFINITION]
@@ -24,8 +32,12 @@ Titled boxes are blockquotes tagged with a kind:
 > ...
 ```
 
-Any kind works and all boxes share one style. The kind becomes the title, so `[!COROLLARY]` gives "Corollary" and `[!PROOF_SKETCH]` gives "Proof sketch". A box without a title is named after its first **bold** term. mdBook's own alerts (`[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`) render as usual.
+Otherwise, a box without a title is named after its first **bold** term. 
 
-Math uses `$...$` inline and `$$...$$` for display.
+### Math
 
-Figures live in `src/<section>/images/<name>.tex` as standalone TikZ documents. Run `./render-figures.sh` to compile them to SVG (needs TeX Live).
+Write LaTeX with `$...$` inline and `$$...$$` for display.
+
+### Figures
+
+Figures live in `src/<section>/images/<name>.tex` as standalone TikZ documents, which are compiled to svg with TeX Live when you run `./render-figures.sh`.
